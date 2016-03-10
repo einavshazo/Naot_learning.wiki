@@ -1,30 +1,34 @@
 # Team Page
 
 ## Team Members
-- [torvalds](https://github.com/torvalds) Linus Torvalds
-- [douglascrockford Douglas](https://github.com/douglascrockford) Crockford
-- [jeresig](https://github.com/jeresig) John Resig
-- [schacon](https://github.com/schacon) Scott Chacon
-- [jlord](https://github.com/jlord) Jessica Lord<sup>1</sup>
+- [Einav Shazo](https://github.com/einavshazo) 
+- [Tanya Luk](https://github.com/tanya-luk) 
+- [Shani Lavan](https://github.com/shani-la) 
+- [Shani Joffe](https://github.com/ShaniJoffe) 
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are four girls at different ages (20-27) from different countries of origins (South Africa, Russia and Israel).
+One of the girls (Einav) is currently a volunteer in "Yedidim" for three years.
 
 ## Client
-
+The organization is "Yedidim" founded in 1991 Yedidim has been reshaping the lives of troubled youth and immigrant children in the hopes of building a better, safer, and more just Israel.
+[official website] (http://www.yedidim.org.il/)
 ### Other stakeholders in the project
-- Course team
+Additional organizations who would be interested in:
+-Production of reports
+-Photos Platform
+-Messaging system
+-Shared activities folder
+-Certificate system
+-Feedback system
 
 ## Team Values
 
-0. A
-0. B
-0. C
+A.variable without capital letters.
+...and more to be comming...
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
-
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
+## Contact us
+by gitthub users or by email twins1989@gmail.com.
