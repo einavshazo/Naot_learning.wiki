@@ -14,13 +14,13 @@ One of the girls (Einav) is currently a volunteer in "Yedidim" for three years.
 The organization is "Yedidim" founded in 1991 Yedidim has been reshaping the lives of troubled youth and immigrant children in the hopes of building a better, safer, and more just Israel.
 [official website] (http://www.yedidim.org.il/)
 ### Other stakeholders in the project
-Additional organizations who would be interested in:
--Production of reports
--Photos Platform
--Messaging system
--Shared activities folder
--Certificate system
--Feedback system
+Additional organizations who would be interested in: </br>
+- Production of reports
+- Photos Platform
+- Messaging system
+- Shared activities folder
+- Certificate system
+- Feedback system
 
 ## Team Values
 
