@@ -1,16 +1,5 @@
 The SRS review summary should contain the following:
-* Project name.
-* Problems that came up with the SRS itself
+* project name-amigos
+link for the srs.pdf is https://www.dropbox.com/s/ntpx4ungf1bj66x/SRS.pdf?dl=0
 
-| # | Issue |
-|---|-------|
-| 1 | ...   |
-| 2 |       |
 
-Tasks following the SRS review
-(alternatively you can open issues at github and label them with SRS, we will soon learn about that)
-
-| # | Task | Assigned to | Status |
-|---|------|-------------|--------|
-| 1 |      |             |        |
-| 2 |      |             |        |
