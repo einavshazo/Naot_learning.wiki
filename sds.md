@@ -6,7 +6,7 @@ This Document is a documentation and its main goal is to give us a little " peek
   ## SERVER-at this of the project we are holding two options 
     1) we will build a server that will hold and manage all request from user,
     2)we will be based on the existing server in assumption that the server's platform is familiar to our course materiel.
- *WEB-APP-we will build a web-app that will be based on AJ???
+ *WEB-APP-we will build a web-app that will be based on AJ.
  *CREATING USERS 
 
 
@@ -63,7 +63,15 @@ the photos,the users information,the Feedback will all be stored in the DBO.
 | 3 | inexperienced team | Low | use the staff's help and google |
 | 4 | user's verity of ages | Medium | make the app friendly and compatible to all different users |
 ### Initial Test Plan
-
+*Provide user name and a password according to the user's type.
+*Prepare Approval system
+*Reporting Hours
+*Feedback system
+*Gallery
+*Missions List
+*Messages system
+*login/logout
+*An interface for each one of the different types of users using this app
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
 - [[user manual]]
