@@ -36,7 +36,8 @@ Guest-access to the feedback system.
 ## UML Diagrams
 
 ### Deployment Diagrams
-
+<img src="https://github.com/einavshazo/Amigos/blob/master/DeploymentDiagram1.jpg"
+alt="seqViewAll diagram" width="500" height="500">
 ### CRC Cards & Class Diagrams
 <img src="https://github.com/einavshazo/Amigos/blob/master/ClassDiagram1.jpg"
 alt="seqViewAll diagram" width="500" height="500">
