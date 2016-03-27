@@ -38,9 +38,11 @@ Guest-access to the feedback system.
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
-
-### Behaviour : Sequence and/or State Diagrams
-
+<img src="https://github.com/einavshazo/Amigos/blob/master/ClassDiagram1.jpg"
+alt="seqViewAll diagram" width="500" height="500">
+### Behaviour :State Diagrams
+<img src="https://github.com/einavshazo/Amigos/blob/master/stateChart.jpg"
+alt="seqViewAll diagram" width="500" height="500">
 ### Persistence
 * our DataBase will be hold in a server called "DBO".
 the photos,the users information,the Feedback will all be stored in the DBO.
