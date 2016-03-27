@@ -47,7 +47,8 @@ Guest-access to the feedback system.
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
-
+<img src="https://github.com/einavshazo/Amigos/blob/master/ClassDiagram1.jpg"
+alt="Deployment diagram" width="500" height="500">
 ### Behaviour : Sequence and/or State Diagrams
 
 ### Persistence
