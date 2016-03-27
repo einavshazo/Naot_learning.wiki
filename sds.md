@@ -1,13 +1,13 @@
- # SDS - Software Design Specification
+ * SDS - Software Design Specification
 This Document is a documentation and its main goal is to give us a little " peek " to our system,it will demonstrate us  the functionality of our app,how the app answers on the costumer's requirements  ,and how the app deals with the varies edge cases that were derived from the SRS Document,
 ## Document Goals
 
 ### Main Product Features
-  ## SERVER-at this of the project we are holding two options 
+  * SERVER-at this of the project we are holding two options 
     1) We will build a server that will hold and manage all request from user,
     2)We will be based on the existing server in assumption that the server's platform is familiar to our course materiel.
- *WEB-APP-we will build a web-app that will be based on AJ.
- *CREATING USERS 
+ * WEB-APP-we will build a web-app that will be based on AJ.
+ * CREATING USERS 
 
 
 * Permissions -we will have several permissions to our DB.
@@ -38,12 +38,16 @@ Guest-access to the feedback system.
 ### Deployment Diagrams
 <img src="https://github.com/einavshazo/Amigos/blob/master/DeploymentDiagram1.jpg"
 alt="seqViewAll diagram" width="500" height="500">
-### CRC Cards & Class Diagrams
+### CRC Cards & Class Diagrams 
+
+
+<img src="https://github.com/einavshazo/Amigos/blob/master/crc.png"
+alt="seqViewAll diagram" width="800" height="500">
 <img src="https://github.com/einavshazo/Amigos/blob/master/ClassDiagram1.jpg"
-alt="seqViewAll diagram" width="500" height="500">
+alt="seqViewAll diagram" width="800" height="500">
 ### Behaviour :State Diagrams
 <img src="https://github.com/einavshazo/Amigos/blob/master/statechart.jpg"
-alt="seqViewAll diagram" width="500" height="500">
+alt="seqViewAll diagram" width="800" height="500">
 ### Persistence
 * our DataBase will be hold in a server called "DBO".
 the photos,the users information,the Feedback will all be stored in the DBO.
