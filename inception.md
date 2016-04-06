@@ -4,11 +4,8 @@
 We use a hybrid of waterfall and Scrum processes, as the course demands to work by slow steps and follow the demands , therefore we also combine the practical work every meeting and do a survey about it , 
 
 ### Initial Feature List
-1. produce reports 
-2. photo review
-3. messages system
-4. a shares reservoir of the upcoming events .
-5. feedback page 
+1. Setting of the students to private\little groups  with teachers in specific classes
+
 
 
 ### Initial Planning
@@ -20,14 +17,13 @@ We use a hybrid of waterfall and Scrum processes, as the course demands to work 
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | unexpected problems with costumer's existing DB | medium | deep understatement of the existing DB and fix when needed|
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | inexperienced team | Low | use the staff's help and google |
-| 4 | user's verity of ages | Medium | make the app friendly and compatible to all different users |
-
+| 1 | New Technology | Medium | Take an online Mean course Build Prototype |
+| 2| Inexperienced team | Low | Use the staff's help and google |
+| 3| User's verity of ages | Medium | Make the app friendly and compatible to all different users |
+| 4| Bad understanding in computers from costumer's side | Medium | Giving good explanation about the new system to the costumer |
 
 ## Development
-we will use "Brakats" environment and WordPress.
+we will use "Brackats" environment and WordPress.
 
 ### Tools
 JavaScript.
