@@ -1,1 +1,1 @@
-Welcome to the Amigos wiki!
+Welcome to the Naot Learning wiki!
