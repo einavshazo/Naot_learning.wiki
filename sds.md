@@ -39,7 +39,7 @@ alt="seqViewAll diagram" width="500" height="500">
 
 <img src="https://github.com/einavshazo/Amigos/blob/master/crc.png"
 alt="seqViewAll diagram" width="800" height="500">
-<img src="https://github.com/einavshazo/Amigos/blob/master/ClassDiagram1.jpg"
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/classDiagram.png"
 alt="seqViewAll diagram" width="800" height="500">
 ### Behaviour :State Diagrams
 <img src="https://github.com/einavshazo/Amigos/blob/master/statechart.jpg"
