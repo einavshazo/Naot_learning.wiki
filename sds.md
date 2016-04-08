@@ -55,22 +55,28 @@ alt="seqViewAll diagram" width="800" height="500">
 
 ### Risk Management
 
+### Risk Management
+
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | unexpected problems with costumer's existing DB | medium | deep understatement of the existing DB and fix when needed|
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | inexperienced team | Low | use the staff's help and google |
-| 4 | user's verity of ages | Medium | make the app friendly and compatible to all different users |
+| 1 | New Technology | Medium | Take an online Mean course Build Prototype |
+| 2| Inexperienced team | Low | Use the staff's help and google |
+| 3| User's verity of ages | Medium | Make the app friendly and compatible to all different users |
+| 4| Bad understanding in computers from costumer's side | Medium | Giving good explanation about the new system to the costumer |
 ### Initial Test Plan
-* Provide user name and a password according to the user's type.
-* Prepare Approval system.
-* Reporting Hours.
-* Feedback system.
-* Gallery.
-* Missions List.
-* Messages system.
+
 * login/logout.
 * An interface for each one of the different types of users using this app.
+* Provide user name and a password according to the user's type.
+* Prepare Approval system.
+* pupil enter hours.
+* pupil enter requested lessons.
+* tutor enter hours.
+* tutor enter reported hours.
+* coordinator views pupil's constraints.
+* coordinator views tutor's constraints.
+* coordinator sets the schedule .
+
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
