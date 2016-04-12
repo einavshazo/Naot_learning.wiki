@@ -37,7 +37,7 @@ alt="seqViewAll diagram" width="500" height="500">
 ### CRC Cards & Class Diagrams 
 
 
-<img src="https://github.com/einavshazo/Amigos/blob/master/crc.png"
+<img src="Naot_learning/cardsD.PNG"
 alt="seqViewAll diagram" width="800" height="500">
 <img src="https://github.com/einavshazo/Naot_learning/blob/master/classDiagram.png"
 alt="seqViewAll diagram" width="800" height="500">
