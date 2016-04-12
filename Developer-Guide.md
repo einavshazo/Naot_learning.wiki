@@ -1,14 +1,8 @@
-# Developer Guide - "Ein-Prat - Stay Connected"
-
-### Wants Our Code?
-
-The source code is available(!!) in "Ein-Prat-The-Academy-For-Leadership" Source Code directory in this repository: 
-<br>
-<AddLink>
+# Developer Guide
 
 ### Project License
 
-Copyright (c) 2016, Netanel Amiel, Assaf Assal, Danny Volpov, Ori Halyo , Gershon Graos.
+Copyright (c) 2016, Einav Shazo,Tanya Lukovizkaya,Shani Joffe, Shani Lavan.
 <br>
 Azrieli - College of Engineering Jerusalem.
 <br/>
@@ -25,20 +19,14 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ### Directory Files and Folders:
 
-Link To Folder: [Main Folder](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership)
+[Files and Folders](https://github.com/einavshazo/Naot_learning)
 <br>
-<Fix Files!!!>
 
-### How to build a new version?
-The new version will be availiable under main-folder.
-<br>
-We will make the version number relevant and actual during the number of milestones we will implement.
+### New version:
+Our new version will be availabe in the file above.
 
-### How to get the list of bugs and get task to work on bug
-* Information of each Bug will update and appear on future directory "Bugs"->info under main folders tree. 
-* For each bug that you want to handle- get its path from details file above- on finish- update the bug status.
+### Bugs
+* Bugs will appear in a diffrent directory. 
 
-### Project Documentetion
-* Each main change all over the way- will update on each "save" operation.
-
-* Files status is available on each folder. 
+### Project Documentation
+* Files status is available. 
