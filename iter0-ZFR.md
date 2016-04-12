@@ -15,7 +15,7 @@ This document describes how to develop what is required to continue the project.
 
 ##Product Documentation:
 ####[User Manual](https://github.com/einavshazo/Naot_learning/wiki/user-manual)
-[Developer Guide](https://github.com/einavshazo/Naot_learning/wiki/Developer-Guide)
+####[Developer Guide](https://github.com/einavshazo/Naot_learning/wiki/Developer-Guide)
 
 ##Prototype of our web
 <img src="https://github.com/einavshazo/Naot_learning/blob/master/prototype.jpg"
