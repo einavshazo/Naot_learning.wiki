@@ -15,6 +15,9 @@ This document describes how to develop what is required to continue the project.
 [Developer Guide]//NEW PAGE IN THE WIKI,LICENCE AND 
 
 ##Prototype
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/prototype.jpg"
+alt="seqViewAll diagram" width="500" height="500">
+
 
 ##Next Iteration
 []//קישור להרצאה הבאה
