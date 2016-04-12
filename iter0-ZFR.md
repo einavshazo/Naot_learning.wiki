@@ -1,4 +1,5 @@
 ##Introduction:
+
 This document describes how to develop what is required to continue the project. Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply. iteration 0 - ZFR contain:
 
 * List of User Stories sorted by customer needs and divided by rounds.
@@ -10,11 +11,11 @@ This document describes how to develop what is required to continue the project.
 ####[Product Backlog](https://github.com/einavshazo/Naot_learning/issues)
 ##Version Control: קישור לכל המסמכים בסדר מסוים,לסדר יפה <Code>
 []
-##Product Documentation://לשנות את השם למשהו אחר 
+##Product Documentation:
 [User Manual]//NEW PAGE IN THE WIKI
 [Developer Guide]//NEW PAGE IN THE WIKI,LICENCE AND 
 
-##Prototype
+##Prototype of our web
 <img src="https://github.com/einavshazo/Naot_learning/blob/master/prototype.jpg"
 alt="seqViewAll diagram" width="500" height="500">
 
