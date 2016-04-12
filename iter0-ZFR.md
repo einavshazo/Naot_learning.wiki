@@ -9,10 +9,12 @@ This document describes how to develop what is required to continue the project.
 
 ##Product Backlog: 
 ####[Product Backlog](https://github.com/einavshazo/Naot_learning/issues)
-##Version Control: קישור לכל המסמכים בסדר מסוים,לסדר יפה <Code>
-[]
+
+##Version Control: 
+####[Code](https://github.com/einavshazo/Naot_learning) 
+
 ##Product Documentation:
-[User Manual]//NEW PAGE IN THE WIKI
+####[User Manual](https://github.com/einavshazo/Naot_learning/wiki/user-manual)
 [Developer Guide]//NEW PAGE IN THE WIKI,LICENCE AND 
 
 ##Prototype of our web
