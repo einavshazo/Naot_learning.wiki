@@ -14,6 +14,7 @@
 ## Tests
 * Moving between Pages -V
 * Inserting information to the database -V
+* Visuals tests to see our app design.-V
 
 ## Points:
 * Building Home Page - 10 Points
