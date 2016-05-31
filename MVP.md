@@ -18,17 +18,24 @@
 
 ## Points:
 * Building Home Page - 10 Points
-* Building student page - 10 Points
-* Building tutor page - 10 Points
-* Building coordinator page - 10 Points
-* Building manger page - 10 Points
+* Building the SQL tables- 10 Points
+* Creating the SQL tables- 10 Points
+* Getting to know angular and the first design of the app - 10 Points
+* Build the login/logout options- 10 Points
 * Being able to add and delete details - 5 Points
-* Create data tables - 10 Points
 
-Total: 65 points
+Total: 55 points
 
 ## Results:
-* (More Picture of our app design are going to be here..)
+* This is the result of our Design (with Angular):
+![Angular]
+(https://github.com/einavshazo/Naot_learning/blob/master/home.png)
+* This is the results of our Database:
+![login]
+(https://github.com/einavshazo/Naot_learning/blob/master/Enter.png)
+![register]
+(https://github.com/einavshazo/Naot_learning/blob/master/Register.png)
 
+(Later on we will merge them all together..)
 ## Next Iteration
 [Iteration 2]()
