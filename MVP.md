@@ -38,4 +38,4 @@ Total: 55 points
 
 (Later on we will merge them all together..)
 ## Next Iteration
-[Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/_new)
+[Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/Iteration-2-----Handling-Passwords-and-Merging)
