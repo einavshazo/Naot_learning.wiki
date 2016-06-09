@@ -18,9 +18,23 @@ This document describes how to develop what is required to continue the project.
 ####[Developer Guide](https://github.com/einavshazo/Naot_learning/wiki/Developer-Guide)
 
 ##Prototype of our web
-<img src="https://github.com/einavshazo/Naot_learning/blob/master/prototype.jpg"
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/public/images/13382334_10207464095214485_912005905_n.jpg"
 alt="seqViewAll diagram" width="500" height="500">
 
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/public/images/13392965_10207464094894477_701772641_n.jpg"
+alt="seqViewAll diagram" width="500" height="500">
+
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/public/images/13400967_10207464095094482_453607647_n.jpg"
+alt="seqViewAll diagram" width="500" height="500">
+
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/public/images/13401026_10207464095174484_779175131_n.jpg"
+alt="seqViewAll diagram" width="500" height="500">
+
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/public/images/13401090_10207464094974479_1848081072_n%20(1).jpg"
+alt="seqViewAll diagram" width="500" height="500">
+
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/public/images/13401090_10207464094974479_1848081072_n.jpg"
+alt="seqViewAll diagram" width="500" height="500">
 
 ##Next Iteration
 
