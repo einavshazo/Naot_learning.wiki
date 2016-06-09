@@ -32,19 +32,19 @@ our charterers  are:
 ## UML Diagrams
 
 ### Deployment Diagrams
-<img src="https://github.com/einavshazo/Amigos/blob/master/DeploymentDiagram1.jpg"
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/documents/DeploymentDiagram1.jpg"
 alt="seqViewAll diagram" width="500" height="500">
 
 ### CRC Cards & Class Diagrams 
 
 
-<img src="https://github.com/einavshazo/Naot_learning/blob/master/cardsD.PNG"
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/documents/crc.png"
 alt="seqViewAll diagram" width="800" height="500">
 ###Class Diagram
-<img src="https://github.com/einavshazo/Naot_learning/blob/master/classDiagram.png"
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/documents/classDiagram.png"
 alt="seqViewAll diagram" width="800" height="500">
 ### Behaviour :State Diagrams
-<img src="https://github.com/einavshazo/Amigos/blob/master/statechart.jpg"
+<img src="https://github.com/einavshazo/Naot_learning/blob/master/documents/statechart.jpg"
 alt="seqViewAll diagram" width="800" height="500">
 ### Persistence
 
