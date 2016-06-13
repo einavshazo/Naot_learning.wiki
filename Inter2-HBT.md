@@ -1,13 +1,13 @@
-# HBM - Handling DataBase and Merging
+# HBM - Handling DataBase Tables
 
 ## Iteration Goals
 * Building student page.
 * Building tutor page .
 * Building coordinator page.
 * Building manger page.
-* Handle reset password to students .
-* Handle password reset to coordinator or manager.
-* Handle reset passwords to teachers .
+* Being able to add new user .
+* Being able to delete user.
+* Being able to change user's details.
 
 ## Roles
 
@@ -18,17 +18,21 @@
 [Our Issues](https://github.com/einavshazo/Naot_learning/issues)
 
 ## Tests
-* Reset password to students,teachers coordinators and managers. -V
-* Inserting wrong password. -V
+* Adding new users. -V
+* Deleting user. -V
+* Change user's details. -V
 * Visuals tests to see our app design.-V
 
 ## Points:
-* Building student page - 5 Points
-* Building tutor page- 5 Points
-* Building coordinator page- 5 Points
-* Building manger page - 5 Points
-* Handle reset password to students,teachers coordinators and managers- 10 Points
-Total: 85 points
+* Building student page - 5 Points.
+* Building tutor page- 5 Points.
+* Building coordinator page- 5 Points.
+* Building manger page - 5 Points.
+* Being able to add new user - 8 Points.
+* Being able to delete user - 8 Points.
+* Being able to change user's details - 8 Points.
+
+Total: 99 points
 
 ## Results:
 Comming soon...
