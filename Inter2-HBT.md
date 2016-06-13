@@ -35,7 +35,15 @@
 Total: 99 points
 
 ## Results:
-Comming soon...
+### Add users:
+![Add users]
+(https://github.com/einavshazo/Naot_learning/blob/master/documents/addusers.jpg)
+### Delete users:
+![Delete users]
+(https://github.com/einavshazo/Naot_learning/blob/master/documents/delete%20user.jpg)
+### Edit users:
+![Edit users]
+(https://github.com/einavshazo/Naot_learning/blob/master/documents/edit%20user.jpg)
 
 ## Next Iteration:
-[Iteration 3](https://github.com/einavshazo/Naot_learning/wiki/_new)
+[Iteration 3](https://github.com/einavshazo/Naot_learning/wiki/Iter3---CIX)
