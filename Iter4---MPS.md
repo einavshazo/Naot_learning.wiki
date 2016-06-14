@@ -31,6 +31,3 @@ Total: 190 points
 
 ## Results:
 Comming soon...
-
-## Next Iteration:
-[Iteration 3](https://github.com/einavshazo/Naot_learning/wiki/_new)
