@@ -13,7 +13,7 @@
 * Product Owner:[Tanya ](https://github.com/tanya-luk), [ Shani L.](https://github.com/shani-la)
 
 ## Issue Management
-[Our Issues](https://github.com/einavshazo/Naot_learning/issues)
+[Our Issues](https://github.com/einavshazo/Naot_learning/wiki/Iter4---MPS)
 
 ## Tests
 * Insert hours as a student. -V
