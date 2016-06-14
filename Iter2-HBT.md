@@ -18,10 +18,10 @@
 [Our Issues](https://github.com/einavshazo/Naot_learning/issues)
 
 ## Tests
-* Adding new users. -V
-* Deleting user. -V
-* Change user's details. -V
-* Visuals tests to see our app design.-V
+- [x] Adding new users. 
+- [x] Deleting user. 
+- [x] Change user's details. 
+- [x] Visuals tests to see our app design.
 
 ## Points:
 * Building student page - 5 Points.
