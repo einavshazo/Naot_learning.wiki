@@ -16,10 +16,10 @@
 [Our Issues](https://github.com/einavshazo/Naot_learning/issues)
 
 ## Tests
-* Forget password. -V
-* Synchronisation between students and teachers. -V
-* Try to access pages from each user. -V
-* Visuals tests to see our app design.-V
+* Forget password.
+* Synchronisation between students and teachers. 
+* Try to access pages from each user. 
+* Visuals tests to see our app design.
 
 ## Points:
 * Manage the scheduling system - 15 Points.
