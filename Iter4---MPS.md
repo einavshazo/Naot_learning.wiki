@@ -1,4 +1,4 @@
-# CIX -  Calinder and Input to XL
+# MPS -  Merging, Password resetting and Scheduling
 
 ## Iteration Goals
 
