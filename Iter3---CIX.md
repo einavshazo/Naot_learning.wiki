@@ -1,4 +1,4 @@
-# CIX -  Calinder and Input to XL
+# CIX -  Calendar and Input to XL
 
 ## Iteration Goals
 
