@@ -38,4 +38,4 @@ Total: 55 points
 
 (Later on we will merge them all together..)
 ## Next Iteration
-[Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/Inter2-HBT)
+[Iteration 2](https://github.com/einavshazo/Naot_learning/wiki/Iter2-HBT)
