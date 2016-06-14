@@ -38,4 +38,4 @@ alt="seqViewAll diagram" width="500" height="500">
 
 ##Next Iteration
 
-####[Iteration 1 - MVP](https://github.com/einavshazo/Naot_learning/blob/master)
+####[Iteration 1 - MVP](https://github.com/einavshazo/Naot_learning/wiki/Iter1-MVP)
