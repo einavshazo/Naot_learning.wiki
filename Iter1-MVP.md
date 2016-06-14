@@ -12,9 +12,9 @@
 ## Issue Management
 [Our Issues](https://github.com/einavshazo/Naot_learning/issues)
 ## Tests
-* Moving between Pages -V
-* Inserting information to the database -V
-* Visuals tests to see our app design.-V
+- [x] Moving between Pages .
+- [x] Inserting information to the database .
+- [x] Visuals tests to see our app design.
 
 ## Points:
 * Building Home Page - 10 Points
