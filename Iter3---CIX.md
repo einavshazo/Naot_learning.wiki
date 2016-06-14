@@ -30,7 +30,13 @@
 Total: 130 points
 
 ## Results:
-Comming soon...
+### Adding the calendar:
+![Adding the calendar]
+(https://github.com/einavshazo/Naot_learning/blob/master/documents/calendar.jpg)
+
+### Output to excel file:
+![Output to excel file]
+(https://github.com/einavshazo/Naot_learning/blob/master/documents/excel.jpg)
 
 ## Next Iteration:
 [Iteration 4](https://github.com/einavshazo/Naot_learning/wiki/Iter4---MPS)
