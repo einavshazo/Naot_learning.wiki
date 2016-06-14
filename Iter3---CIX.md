@@ -16,7 +16,7 @@
 [Our Issues](https://github.com/einavshazo/Naot_learning/wiki/Iter4---MPS)
 
 ## Tests
-* Insert hours as a student. -V
+- [x] Insert hours as a student. -V
 * Insert hours as a teacher. -V
 * Input the user's list to an xl file . -V
 * Visuals tests to see our app design.-V
