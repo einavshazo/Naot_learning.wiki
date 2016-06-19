@@ -9,7 +9,7 @@
 
 ## Roles
 
-* Scrum Master:[Shani J.](https://github.com/ShaniJoffe), [Einav](https://github.com/einavshazo)
+* Scrum Master:[Shani J.](https://github.com/ShaniJoffe)
 * Product Owner:[Tanya ](https://github.com/tanya-luk), [ Shani L.](https://github.com/shani-la)
 
 ## Issue Management
