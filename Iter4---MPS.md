@@ -1,25 +1,31 @@
 # MPS -  Merging, Password resetting and Scheduling
 
+[live application](http://amigos-yedidim.azurewebsites.net/#/)
+
 ## Iteration Goals
+
+In this iteration we mainly worked on Scheduling the system and managing the users system.
 
 * Handle password resetting .
 * Manage the scheduling system .
-* Merging between the client side and the server.
+* Merging between the client side's designs and the current server.
 * Manage permissions to each page.
+
+Under the circumstances (Changing organization in the middle of the semester), We haven't finished the merging and the permissions. Although, The system will be working fine in the end of the semester. (And we will be working on some additional extended in the summer).
 
 ## Roles
 
-* Scrum Master:[Shani J.](https://github.com/ShaniJoffe), [Einav](https://github.com/einavshazo)
-* Product Owner:[Tanya ](https://github.com/tanya-luk), [ Shani L.](https://github.com/shani-la)
+* Scrum Master: [Einav](https://github.com/einavshazo)
+* Product Owner:[Tanya ](https://github.com/tanya-luk), [ Shani L.](https://github.com/shani-la), [Shani J.](https://github.com/ShaniJoffe)
 
 ## Issue Management
 [Our Issues](https://github.com/einavshazo/Naot_learning/issues)
 
 ## Tests
-* Forget password.
-* Synchronisation between students and teachers. 
-* Try to access pages from each user. 
-* Visuals tests to see our app design.
+- [x] Forget password.
+- [x] Being able to choose options for the class as a student and as a teacher. 
+- [ ] Try to access pages from each user. 
+
 
 ## Points:
 * Manage the scheduling system - 15 Points.
@@ -28,6 +34,22 @@
 * Manage permissions to each page- 5 Points.
 
 Total: 190 points
+## Summery:
+* In the beginning we started our project as an application for the organization "Yedidim". Later on we changed to the organization to "Naot Lemida" because we realized that the project of "Yedidim" was too complicated for course requirements. After we change our organization we had a meeting with Eden (The contact of the organization) and realized the organizations demands. Right after that we started a massive work on the project and made up most of the gaps in the SDS,SRS ZFR and all the Iterations.
+
+* The organization demands were: 
+  1. An application for scheduling of "helping" lessons.
+  2. The application will be able to get the wanted hours from the student and the teachers and save it in the DB.
+  3. Coordinators will be able to get the options and merge between it and save it to a schedule.
+  4. In addition the application will be able to produce reports about student, tutors and lessons.
+
+Thanks to the complicate situation with the changing organization we finished the i. and ii. The other two, iii. and iv. we finished only partially and we will finish during the summer.
+
+* Drawing lessons:
+  * Most of the work were dune on planing the project instead of investing all of that work in the code working.
+  * Did not had a previous knowledge with GitHub, Git, Kinds of servers that we can work with.
+  * We split in to two groups without contacting too much with each other - The two groups should have continuous contact with each other.
+
 
 ## Results:
-Comming soon...
+In the end of the summer...
