@@ -50,6 +50,15 @@ Thanks to the complicate situation with the changing organization we finished th
   * Did not had a previous knowledge with GitHub, Git, Kinds of servers that we can work with.
   * We split in to two groups without contacting too much with each other - The two groups should have continuous contact with each other.
 
+* The Project Experience
+  * Working with Four different computers: For the first time in forever we had to program from four different computers threw Git and GitHub.
+  * Working with the courses tools gave us experience and strengthened our ability to learn new things on our own.
+  * Working in a group of four people thought us to work together, to to settle when needed and to stand on our own (like choosing to work with MVC5).
+
+* Programming Languages, Software and Technologies
+  * Client Side: JavaScript, Angular, Brackets, CSS, HTML.
+  * Server Side: VisualStudio, c#, MVC5, ASP.NET.
+
 
 ## Results:
 In the end of the summer...
