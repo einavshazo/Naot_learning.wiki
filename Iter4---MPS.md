@@ -64,4 +64,4 @@ Thanks to the complicate situation with the changing organization we finished th
   * Available: The system has the security with the RSA algorithm that comes with ASP.NET, MVC5. 
 
 ## Results:
-[live application](https://github.com/einavshazo/Naot_learning/blob/master/slideshow/סיכום%20פרוייקט.pptx)
+[Slide show](https://github.com/einavshazo/Naot_learning/blob/master/slideshow/סיכום%20פרוייקט.pptx)
